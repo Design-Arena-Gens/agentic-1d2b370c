@@ -915,3 +915,20 @@ config/database.yml
 *.zip
 
 # ===== END =====
+
+# --- Allow source tree ---
+!app/
+!app/**
+!components/
+!components/**
+!lib/
+!lib/**
+
+# --- Allow critical configs ---
+!package.json
+!tsconfig.json
+!.eslintrc.json
+!postcss.config.js
+!tailwind.config.ts
+!next.config.mjs
+!next-env.d.ts

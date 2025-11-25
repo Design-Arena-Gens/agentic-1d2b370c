@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-terminal-background text-terminal-text font-mono h-full;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  @apply text-terminal-accent underline-offset-2 hover:text-terminal-neon;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #020409;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 159, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 255, 159, 0.6);
+}
+
+pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
